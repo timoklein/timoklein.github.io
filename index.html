@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
 
     <title>Timo Klein</title>
     <meta name="author" content="Timo Klein" />
@@ -113,7 +114,7 @@
           </article>
 
           <article class="pub">
-            <a class="pub-figure" href="https://openreview.net/forum?id=7rfdenlP1L">
+            <a class="pub-figure on-white" href="https://openreview.net/forum?id=7rfdenlP1L">
               <img
                 src="assets/images/2025_Hyperpp.png"
                 width="584"
@@ -155,7 +156,10 @@
 
           <article class="pub">
             <a class="pub-figure logo" href="https://arxiv.org/abs/2609.28248">
-              <img src="assets/images/2026_hyperbolix.png" width="900" height="541" alt="The hyperbolix logo." />
+              <picture>
+                <source srcset="assets/images/2026_hyperbolix_dark.png" media="(prefers-color-scheme: dark)" />
+                <img src="assets/images/2026_hyperbolix.png" width="900" height="541" alt="The hyperbolix logo." />
+              </picture>
             </a>
             <div>
               <h3>
@@ -187,7 +191,7 @@
           </article>
 
           <article class="pub">
-            <a class="pub-figure" href="https://openreview.net/forum?id=r01fcKhzT5">
+            <a class="pub-figure on-white" href="https://openreview.net/forum?id=r01fcKhzT5">
               <img
                 src="assets/images/2024_BRB.png"
                 width="1242"
@@ -227,7 +231,7 @@
           </article>
 
           <article class="pub">
-            <a class="pub-figure" href="https://arxiv.org/abs/2411.04832">
+            <a class="pub-figure on-white" href="https://arxiv.org/abs/2411.04832">
               <img
                 src="assets/images/2024_Plasticity_Survey.png"
                 width="1284"
@@ -282,6 +286,13 @@
               <strong><a href="https://github.com/timoklein/nexrl">nexrl</a></strong>. JAX and Flax NNX reference
               implementation for a wide range of reinforcement learning algorithms, from PPO and SAC to Dreamer and
               MuZero.
+            </li>
+            <li>
+              <strong><a href="https://github.com/timoklein/redo">redo</a></strong>. PyTorch reimplementation of ReDo,
+              the method for recycling dormant neurons from
+              <a href="https://arxiv.org/abs/2302.12902"
+                ><em>The Dormant Neuron Phenomenon in Deep Reinforcement Learning</em></a
+              >.
             </li>
             <li>
               <strong>hpc-compute</strong>. Agent tooling for managing and monitoring experiments in high-performance
