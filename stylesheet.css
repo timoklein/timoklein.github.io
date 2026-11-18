@@ -197,38 +197,24 @@ b {
   margin-bottom: 0;
 }
 
-/* ---------- Section label: the CV's \cvsection ---------- */
+/* ---------- Section headings ---------- */
 
 section {
-  margin-top: 38px;
+  margin-top: 44px;
 }
 
 h2 {
-  display: flex;
-  align-items: center;
   margin: 0 0 16px;
   font-family: var(--sans);
-  font-size: 13.5px;
+  font-size: 23px;
   font-weight: 600;
   line-height: 1.2;
-  letter-spacing: 0.085em;
-  text-transform: uppercase;
-  color: var(--accent);
-}
-
-h2::after {
-  content: "";
-  flex: 1;
-  height: 1px;
-  margin-left: 10px;
-  background: var(--rule);
 }
 
 h2 .note {
-  margin-left: 10px;
+  margin-left: 8px;
+  font-size: 14.5px;
   font-weight: 400;
-  letter-spacing: 0;
-  text-transform: none;
   color: var(--muted);
 }
 
@@ -243,6 +229,23 @@ h2 .note {
 
 .pub + .pub {
   margin-top: 26px;
+}
+
+.pub.featured {
+  display: block;
+  margin-bottom: 34px;
+}
+
+.pub.featured h3 {
+  font-size: 21px;
+}
+
+.pub.featured .pub-figure {
+  margin: 12px 0 10px;
+}
+
+.pub.featured .summary {
+  margin-top: 0;
 }
 
 .pub-figure {
