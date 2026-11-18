@@ -67,20 +67,7 @@
   --code: #f7f4f1;
   --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
   --sans: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
-  color-scheme: light dark;
-}
-
-/* Dark theme, chosen by the visitor's system setting. The accent is a lighter
-   shade of the same orange, because #b4491c is too dark to read on black. */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --ink: #ebe6e0;
-    --muted: #a8a199;
-    --accent: #e8875a;
-    --rule: rgba(232, 135, 90, 0.4);
-    --paper: #171513;
-    --code: #221f1c;
-  }
+  color-scheme: light;
 }
 
 *,
@@ -262,17 +249,6 @@ h2 .note {
 
 .pub-figure.logo img {
   padding: 4px 22px;
-}
-
-/* Paper figures drawn on white: in the dark theme they sit on a white tile
-   with a margin, slightly dimmed so the tile does not glare. */
-@media (prefers-color-scheme: dark) {
-  .pub-figure.on-white img {
-    padding: 8px;
-    border-radius: 4px;
-    background: #ffffff;
-    filter: brightness(0.9);
-  }
 }
 
 .pub h3 {
