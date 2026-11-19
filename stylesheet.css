@@ -197,6 +197,16 @@ b {
   color: var(--accent);
 }
 
+.questions a {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.questions a:hover,
+.questions a:focus-visible {
+  color: var(--accent);
+}
+
 /* ---------- Section headings ---------- */
 
 section {
