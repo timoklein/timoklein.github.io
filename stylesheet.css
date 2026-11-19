@@ -184,6 +184,19 @@ b {
   margin-bottom: 0;
 }
 
+.questions {
+  margin: -0.35em 0 0.75em;
+  padding-left: 1.1em;
+}
+
+.questions li {
+  margin-bottom: 4px;
+}
+
+.questions li::marker {
+  color: var(--accent);
+}
+
 /* ---------- Section headings ---------- */
 
 section {
